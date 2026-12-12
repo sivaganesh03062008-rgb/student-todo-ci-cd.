@@ -1,0 +1,11 @@
+
+{
+  "name": "student-todo-ci-cd",
+  "version": "1.0.0",
+  "description": "A Student To-Do List application demonstrating CI/CD using GitHub Actions",
+  "type": "module",
+  "scripts": {
+    "build": "node --check src/tasks.js",
+    "test": "node --test"
+  }
+}
